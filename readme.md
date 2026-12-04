@@ -2,6 +2,10 @@
 
 ---
 
+> **Backup/clone of [MarshMeadow/dantotustatic](https://github.com/MarshMeadow/dantotustatic)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 
 Alert! Moved here: https://github.com/MarshMeadow/dantotsuapp.netlify.app
 
